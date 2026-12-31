@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+    - name: stg_cust
+      database: DQ_DEMO
+      schema: CURATED
+
+      tables:
+      - name: CUR_CUSTOMERS  
